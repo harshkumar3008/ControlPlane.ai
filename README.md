@@ -160,7 +160,4 @@ streamlit run app.py
 
 ---
 
-## 7. Prototype Demonstration Video
 
-* **Video Walkthrough:** `[Insert Public / Unlisted Video Link Here]`
-* **Duration:** Under 3 Minutes (Covers problem context, architecture, and live UI scenario walk-throughs)
